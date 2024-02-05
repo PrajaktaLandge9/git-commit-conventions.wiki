@@ -1,6 +1,5 @@
-Welcome to the git-commit-conventions wiki!
 
-## Git Conventional Commits 
+###  Git Conventional Commits 
 
 * Conventional commits are the specifications for commit messages so as their meaning can be understood by machines and humans.
 * It is a way to format the commit messages.
