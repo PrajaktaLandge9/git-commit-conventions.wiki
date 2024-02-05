@@ -1,6 +1,6 @@
 Welcome !
 
-This wiki has information following information :
+This wiki has following information :
 
 * Conventional commits
 * WHY conventional commits are needed
