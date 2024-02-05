@@ -1,1 +1,6 @@
-Welcome to the git-commit-convention wiki!
+Welcome !
+
+This wiki has information following information :
+
+* Conventional commits
+* WHY conventional commits are needed
