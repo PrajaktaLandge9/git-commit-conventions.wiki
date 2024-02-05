@@ -1,5 +1,3 @@
-Welcome to the git-commit-convention wiki!
-
 Welcome to the git-commit-conventions wiki!
 
 ## Git Conventional Commits 
