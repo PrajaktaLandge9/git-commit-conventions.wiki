@@ -30,7 +30,8 @@
 
 _**Diagram :**_
 
-![Screenshot (2690)](https://github.com/PrajaktaLandge9/git-commit-conventions/assets/147074417/408163d3-6837-4e21-9845-38ed5c4739e9)
+![Screenshot (2690)](https://github.com/PrajaktaLandge9/git-commit-conventions/assets/147074417/5d848c25-5872-4394-bf82-bb0d8d50a56f)
+
 
 
 
