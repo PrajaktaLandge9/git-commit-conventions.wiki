@@ -263,6 +263,7 @@ To solve merge conflicts:
 **Below are some questions and answers related to these concepts in this page:**
 
 
+
 **Question**: What are the 7 rules for writing a Git commit message?
 
 **Solution**:Separate subject from body with a blank line.
@@ -274,9 +275,13 @@ Wrap the body at 72 characters.
 Use the body to explain what and why vs. how.
 
 
+
+
 **Question**: What are Git conventions?
 
 **Solution**: Git conventions are standard practices followed by developers when using Git. They include commit message formatting, branch naming conventions, and repository structure.
+
+
 
 
 **Question**: What is a Git branch?
@@ -284,9 +289,13 @@ Use the body to explain what and why vs. how.
 **Solution**: A Git branch is a separate line of development that allows changes to be made to code without affecting the main codebase. It helps organize work and enables parallel development.
 
 
+
+
 **Question**: What is Git merge?
 
 Solution: Git merge is the process of combining changes from one branch into another. It integrates the changes made in a feature branch, for example, into the main branch of a repository.
+
+
 
 
 **Question**: What is the purpose of using branches in Git?
@@ -294,9 +303,13 @@ Solution: Git merge is the process of combining changes from one branch into ano
 **Solution**: Branches in Git allow developers to work on separate features or fixes without disrupting the main codebase. They enable parallel development and facilitate collaboration.
 
 
+
+
 **Question**: How do you create a new branch in Git?
 
 **Solution**: To create a new branch in Git, you can use the command git checkout -b <branch_name>. This command creates a new branch and switches to it in one step.
+
+
 
 
 **Question**: What is the main branch in Git, and why is it important?
@@ -304,9 +317,13 @@ Solution: Git merge is the process of combining changes from one branch into ano
 **Solution**: The main branch in Git, often named main or master, is the default branch where the stable and production-ready version of the code resides. It serves as the foundation for the project and is typically the branch from which other branches are created.
 
 
+
+
 **Question**: How do you resolve merge conflicts in Git?
 
 **Solution**: Merge conflicts occur when Git is unable to automatically merge changes from different branches. To resolve them, you need to manually edit the conflicting files to incorporate the desired changes, then commit the resolved files to complete the merge.
+
+
 
 
 **Question**: What are some best practices for naming Git branches?
@@ -314,9 +331,13 @@ Solution: Git merge is the process of combining changes from one branch into ano
 **Solution**: Some best practices for naming Git branches include using descriptive names that indicate the purpose of the branch, prefixing branch names with identifiers like feature/, bugfix/, or hotfix/, and avoiding special characters or spaces in branch names.
 
 
+
+
 **Question**: Why is it important to follow commit message conventions in Git?
 
 **Solution**: Following commit message conventions in Git ensures clarity, consistency, and traceability in the version control history. It makes it easier for developers to understand the context of changes, track down issues, and collaborate effectively.
+
+
 
 
 **Question**: What is the difference between Git pull and Git fetch?
@@ -324,14 +345,20 @@ Solution: Git merge is the process of combining changes from one branch into ano
 **Solution**: Git pull fetches changes from a remote repository and merges them into the current branch, while Git fetch only downloads the changes from the remote repository without merging them.
 
 
+
+
 **Question**: What is the purpose of Gitignore files?
 
 **Solution**: Gitignore files specify intentionally untracked files that Git should ignore. They are used to exclude files like build artifacts, temporary files, and configuration files from being tracked by Git.
 
 
+
+
 **Question**: How do you check the status of changes in your Git repository?
 
 **Solution**: You can check the status of changes in your Git repository by using the command git status. This command shows which files have been modified, staged, or untracked.
+
+
 
 
 **Question**: What is the difference between merging and rebasing in Git?
