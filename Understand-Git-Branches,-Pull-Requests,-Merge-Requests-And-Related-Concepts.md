@@ -1,4 +1,7 @@
-## What is Git Branch ?
+
+### What is Git Branch ?
+
+
 
 “A branch in Git is simply a lightweight movable pointer to one of the commits.”
 
@@ -24,6 +27,7 @@
 
 * They provide developers with separate workspaces(independent environments) for their code.
 
+
 _**Diagram :**_
 
 
@@ -32,59 +36,80 @@ _**Diagram :**_
 
 
 
+***
+
+
 
 **Git branch naming conventions based on the branch types:** 
+
 
 General convention:
 
 `category/ticket-id/short description`
 
-Ticket-id can be the id of bug that is being solved by the branch or jira id or you can also write no reference if branch has something like deployment-docs,etc
+* Ticket-id can be the id of bug that is being solved by the branch or jira id or you can also write no reference if branch has something like deployment-docs,etc.
 
-Category is the type of branch _E.g - feature, bugfix, hotfix,refactor, release_
-
+* Category is the type of branch _E.g - feature, bugfix, hotfix,refactor, release_ .
 _Example_ : feature/org-123/login-functionality
+
+
+
+***
+
 
 
 **Different types of branches and their conventions with examples are as follows :** 
 
 **Feature Branches:**
-Prefix: feature/
-Description: Describes a new feature or enhancement.
-_Example_: feature/user-authentication
+* Prefix: feature/
+* Description: Describes a new feature or enhancement.
+* _Example_: feature/user-authentication
+
 
 **Bugfix Branches:**
-Prefix: bugfix/
-Description: Fixes a bug or issue.
-_Example_: bugfix/fix-login-error
+* Prefix: bugfix/
+* Description: Fixes a bug or issue.
+* _Example_: bugfix/fix-login-error
+
 
 **Hotfix Branches:**
-Prefix: hotfix/
-Description: Addresses critical issues in production Or the issue which has been arised after shipping the product to the client.
-_Example_: hotfix/security-patch
+* Prefix: hotfix/
+* Description: Addresses critical issues in production Or the issue which has been arised after shipping the product to the client.
+* _Example_: hotfix/security-patch
+
 
 **Refactor Branches:**
-Prefix: refactor/
-Description: Focuses on code restructuring without changing behaviour.It does not affect the end user.
-_Example_: refactor/improve-error-handling
+* Prefix: refactor/
+* Description: Focuses on code restructuring without changing behaviour.It does not affect the end user.
+* _Example_: refactor/improve-error-handling
+
 
 **Release Branches:**
-Prefix: release/
-Description: Prepares for a new release.
-_Example_: release/v2.0
+* Prefix: release/
+* Description: Prepares for a new release.
+* _Example_: release/v2.0
+
 
 **Include the ticket or issue number from your project management system.**
-_Example_: feature/ISSUE-123
+* _Example_: feature/ISSUE-123
+
 
 **Short and Descriptive:**
-Keep branch names concise but descriptive.
-_Example:_ feature/user-profile-update
+* Keep branch names concise but descriptive.
+* _Example:_ feature/user-profile-update
+
 
 **Use Hyphens or Underscores:**
-Separate words with hyphens or underscores.
-_Example:_ feature/new-feature or feature/new_feature
+* Separate words with hyphens or underscores.
+* _Example:_ feature/new-feature or feature/new_feature
 
 By following these conventions, you can maintain a clear and organised structure for your Git branches, making it easier for your team to collaborate and manage code changes effectively
+
+
+
+***
+
+
 
 **Commands used for branch  in Git are as follows:**
 
@@ -107,23 +132,31 @@ _Note_- If lowercase - d is used then the error is generated so as to check if t
 If uppercase -D is used then no error is generated, The branch directly gets deleted.
 
 
-***
-
-
-**Commands in sequence to create a branch from Git Bash  and upload it on GitHub:**
-
-git checkout main
-git branch
-git branch branch-name
-git add . (add the your code files in the branch)
-git commit -m “ ” ( This command saves your branch, Code files, Changes to the local repository)
-git push -u origin branch-name  ( This command uploads the branch to the remote server ( GitHub) ) 
 
 
 ***
+
+
+
+
+> **Commands in sequence to create a branch from Git Bash  and upload it on GitHub:**
+
+1. > git checkout main
+1. > git branch
+1. > git branch branch-name
+1. > git add . (add the your code files in the branch)
+1. > git commit -m “ ” ( This command saves your branch, Code files, Changes to the local repository)
+1. > git push -u origin branch-name  ( This command uploads the branch to the remote server ( GitHub) ) 
+
+
+
+
+***
+
 
 
 **What is a pull request ?**
+
 
 * A pull request (PR) is a way to suggest changes through a branch in your repository to another branch, usually the main branch. It allows you to notify others about the changes you've made, discuss the changes, and collaborate before merging them into the main branch.
 
@@ -133,7 +166,9 @@ git push -u origin branch-name  ( This command uploads the branch to the remote 
 
 * When the pull request is accepted the branch gets merged into the main branch.
 
+
 **Here's a overview:**
+
 
 1.You make changes to a branch in your repository, typically a feature branch.
 
@@ -144,7 +179,9 @@ git push -u origin branch-name  ( This command uploads the branch to the remote 
 4.Once the changes are approved, the pull request is merged, incorporating your changes into the target branch (e.g., the main branch).
 
 
+
 ***
+
 
 
 **What is merge in Git?**
@@ -153,16 +190,19 @@ git push -u origin branch-name  ( This command uploads the branch to the remote 
 
 **git merge command:**
 
-git merge is a command used to integrate changes from one branch into another. It combines changes made on different branches into a single branch, typically merging a feature branch into the main branch.
+"git merge is a command used to integrate changes from one branch into another. It combines changes made on different branches into a single branch, typically merging a feature branch into the main branch."
+
 
 **Merging from Git Bash:**
 
-To merge branches from Git Bash:
+
+To merge branches from **Git Bash**:
 * First, ensure you're on the branch where you want to merge changes (e.g., main).
 
 * Then, use the command git merge <branch_name> to merge the changes from <branch_name> into the current branch.
 
-* Merging from GitHub:
+
+* Merging from **GitHub**:
 
 To merge branches from GitHub:
 * Navigate to the repository on GitHub.
@@ -173,25 +213,28 @@ To merge branches from GitHub:
 
 * If everything looks good, click the "Merge Pull Request" button, Confirm the merge.
 
+
 **Merge Conflicts:**
 
 * Merge conflicts occur when Git is unable to automatically merge changes from different branches. This happens when changes made in one branch conflict with changes made in another branch, such as modifying the same line of code or function differently.
 
 * A conflict is shown as follows: 
 
-> <<<<<<< HEAD (current change )
-> white
-> green
+ `<<<<<<< HEAD (current change )`
+ `white`
+ `green`
 
-> - - - - - - - - -
-> - - - - - - - - -
+ `- - - - - - - - -`
+ `- - - - - - - - -`
 
-> name1
-> name2
+ ` name1`
+ `name2`
 
-> >>>>>>> issue: (Incoming change)
+ `>>>>>>> issue: (Incoming change)`
+
 
 **Solving Merge Conflicts:**
+
 
 To solve merge conflicts:
 * Identify the conflicting files indicated by Git.
@@ -209,10 +252,13 @@ To solve merge conflicts:
 * Push the merged changes to the remote repository if necessary using git push.
 
 
+
 ***
 
 
+
 **Below are some questions and answers related to these concepts in this page:**
+
 
 **Question**: What are the 7 rules for writing a Git commit message?
 
@@ -293,5 +339,5 @@ Rebase, on the other hand, rewrites the commit history, moving the changes from 
 rebasing results in clear and linear commit history but it is complex to solve conflicts in rebasing
 
 
-***
+
 
